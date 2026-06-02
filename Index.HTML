@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Your website html</title>
+        <!-- Include the css file   -->
+        <link defer href="https://prod-us-druid-hs-cdn.azureedge.net/v2/druid_webchat_v2.css" rel="stylesheet">
+    </head>
+    <body>
+        …
+        …
+        <!-- Include the script file   -->
+        <script defer type="text/javascript" src="https://prod-us-druid-hs-cdn.azureedge.net/v2/druid_webchat_v2.js"></script>
+        <!-- Init the webchat component on document load -->
+        <script type="text/javascript">
+            document.addEventListener("DOMContentLoaded", function(event) {
+                DruidWebchat_v2.init({
+                    <!-- Common settings  -->
+                    botId: "e5ad90cf-d769-43b1-b9ee-08debb5739cb",
+                    baseUrl: "https://druidapi.us.druidplatform-hs.com",
+                    queryParams: "", // pass queryParams to AuthorizeAsync method
+                });
+            });
+        </script>
+    </body>
+</html>
